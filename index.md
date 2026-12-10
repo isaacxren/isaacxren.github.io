@@ -54,7 +54,7 @@ Preprints & publications {#papers}
 ### Preprints
 
 {% for item in site.data.items.preprints %}
-* ["{{ item.title }},"]({{ item.url }}) with {{ item.authors }}, {{ item.year }}. {{ item.comment }}.
+* ["{{ item.title }},"]({{ item.url }}) with {{ item.authors }}, {{ item.year }}. {% if item.comment != nil %}{{ item.comment }}.{% endif %}
 {%- endfor %}
 
 ### Journal publications

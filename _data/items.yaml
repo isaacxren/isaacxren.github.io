@@ -1,9 +1,13 @@
 preprints:
+- title: "Notions of Rank for Persistent Homotopy"
+  url: "https://arxiv.org/abs/2612.13321"
+  authors: "Neha Kanaginhal, Yulin Song, Kamillo Ferry, and Anthea Monod"
+  year: "2026"
 - title: "Morse theory of Euclidean distance functions and applications to real algebraic geometry"
   url: "https://arxiv.org/abs/2402.08639"
   authors: "Andrea Guidolin, Antonio Lerario, and Martina Scolamiero"
   year: "2024"
-  comment: "Under revision"
+  comment: "To be published in Discrete & Computational Geometry"
 
 papers:
 - title: "Algebraic Wasserstein distances and stable homological invariants of data"
