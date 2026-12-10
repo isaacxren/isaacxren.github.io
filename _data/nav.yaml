@@ -1,4 +1,6 @@
 - name: home
   url: /
+- name: errata
+  url: /errata
 - name: misc
   url: /misc/

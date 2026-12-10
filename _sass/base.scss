@@ -278,3 +278,8 @@ figure.highlight {
   display: inline-block;
   text-decoration: none;
 }
+
+// begin math
+.mlabel {
+  math-depth: add(1);
+}  // end math
