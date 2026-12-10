@@ -10,7 +10,7 @@ title: Isaac Ren
 
 *Go to:*
 <br />
-{% include nav.html %}
+{% include nav-menu.html %}
 
 *On this page:*
 <br />
