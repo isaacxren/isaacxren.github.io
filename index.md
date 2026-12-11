@@ -24,7 +24,7 @@ title: Isaac Ren
 | twitter: | [@{{ site.twitter.username }}](https://twitter.com/{{ site.twitter.username }})
 |  github: | [@{{ site.github.username }}](https://github.com/{{ site.github.username }})
 
-<hr />
+<hr style="margin-top: 7px" />
 </div>
 
 I am a math postdoctoral researcher at

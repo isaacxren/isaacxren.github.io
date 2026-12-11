@@ -1,13 +1,11 @@
 ---
 layout: default
 title: Errata
+use-math: true
 ---
 
-<link rel="stylesheet" href="https://fred-wang.github.io/MathFonts/TeXGyreSchola/mathfonts.css" />
-<!-- <link rel="stylesheet" href="https://fred-wang.github.io/MathFonts/LatinModern/mathfonts.css" /> -->
-
-Here is a list of errors in my [publications](/#papers) that have been reported
-to me or that I have spotted.
+Here is a list of errors in my [publications](/#papers) that have been spotted
+by myself or others.
 
 _Note: This page uses MathML to render mathematical expressions._
 
@@ -17,7 +15,7 @@ _Note: This page uses MathML to render mathematical expressions._
 
 1. Thank you to Tada Shunsuke for pointing out the following mistake.
 
-    In &sect;4.4, we write that a functor <math><mi>F</mi><mo>:</mo><mi>J</mi><mo>&rightarrow;</mo><msub><ms>vect</ms><mi>K</mi></msub></math> is isomorphic to a subfunctor of <math><msub><mi>K</mi><mi>J</mi></msub></math> if, and only if, <math><mi>F</mi></math> is a filtration and <math><ms>dim</ms><mo>&#x2061;</mo><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>&le;</mo><mn>1</mn></math> for every <math><mi>a</mi></math> in <math><mi>J</mi></math>. This does not hold in all generality: consider the functor <math><mi>F</mi></math> defined by
+    In &sect;4.4, we write that a functor <math><mi>F</mi><mo>:</mo><mi>J</mi><mo>&rightarrow;</mo><msub><ms>vect</ms><mi>K</mi></msub></math> is isomorphic to a subfunctor of <math><msub><mi>K</mi><mi>J</mi></msub></math> if, and only if, <math><mi>F</mi></math> is a filtration and <math><ms>dim</ms><mo>&#x2061;</mo><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>&le;</mo><mn>1</mn></math> for every <math><mi>a</mi></math> in <span style="white-space: nowrap"><math><mi>J</mi></math>.</span> This does not hold in all generality: consider the functor <math><mi>F</mi></math> defined by
     <math display="block">
       <mtable>
         <mtr>

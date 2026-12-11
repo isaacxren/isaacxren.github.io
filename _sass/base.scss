@@ -141,8 +141,9 @@ footer {
     td:first-of-type { text-align: right }
     td:last-of-type { text-align: left }
   }
-  hr { margin: 7px 0 0 }
+  hr { margin: 0 }
   p:first-of-type { margin-top: 0 }
+  p:has(+ hr) { margin-bottom: 7px }
 }
 
 ul {
@@ -283,3 +284,8 @@ figure.highlight {
 .mlabel {
   math-depth: add(1);
 }  // end math
+
+// images
+img {
+  max-width: 100%
+}  // end images

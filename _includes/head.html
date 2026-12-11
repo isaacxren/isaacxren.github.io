@@ -12,6 +12,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,100,1;1,9..144,100..900,100,1&family=Recursive:MONO@1&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="/s/style.css">
+{% if page.use-math -%}
+<link rel="stylesheet" href="https://fred-wang.github.io/MathFonts/TeXGyreSchola/mathfonts.css" />
+<!-- <link rel="stylesheet" href="https://fred-wang.github.io/MathFonts/LatinModern/mathfonts.css" /> -->
+{%- endif %}
 
 {% if page.title == site.title or page.title == nil -%}
 <title>{{ site.title }}</title>
