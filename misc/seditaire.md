@@ -1,6 +1,6 @@
 ---
-layout: with-nav-no-title
-title: Seditaire
+layout: default
+title: Seditaire - Klondike Solitaire in sed
 ---
 
 {%- capture readme -%}

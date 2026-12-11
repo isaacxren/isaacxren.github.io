@@ -1,5 +1,5 @@
 ---
-layout: with-nav
+layout: default
 title: Miscellaneous
 ---
 

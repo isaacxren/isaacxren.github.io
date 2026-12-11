@@ -1,5 +1,6 @@
 ---
-layout: without-nav
+layout: default
+hide-nav: true
 title: Isaac Ren
 ---
 
