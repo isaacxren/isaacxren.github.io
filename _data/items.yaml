@@ -42,6 +42,12 @@ conf:
   year: "July 2021"
 
 talks:
+- title: "Rank invariants and chain modularity"
+  conference: "TDA Week 2026"
+  conf_url: "https://sites.google.com/view/tdaweek2026"
+  date: "November 19, 2026"
+  location: "Sendai, Japan"
+  slides: "/s/slides/REN-Isaac_tda-week26.pdf"
 - title: "Morse theory of distance functions between algebraic varieties"
   conference: "10th International Mathematics and Informatics Conference: Distance and critical points"
   conf_url: "https://mathinfo.ms.sapientia.ro/2025/"
