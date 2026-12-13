@@ -2,8 +2,12 @@
 <div class="centered">
 <p><a href="#" title="Top of the page" class="to-top">~ ˆ ~</a></p>
 <small>
-Typeset in <a href="https://fraunces.undercase.xyz/">Fraunces</a> by Undercase Type and <a href="https://recursive.design/">Recursive Mono</a> by Arrow Type.
+The site’s typefaces are <a href="https://fraunces.undercase.xyz/">Fraunces</a> by Undercase Type and <a href="https://recursive.design/">Recursive Mono</a> by Arrow Type.
 <br />
+{%- if page.use-math %}
+This page uses MathML to render mathematical expressions. The mathematical typeface is <a href="https://www.gust.org.pl/projects/e-foundry/tex-gyre#Schola">TeX Gyre Schola</a> by GUST.
+<br />
+{%- endif %}
 External links are not regularly maintained and may be broken.
 <br />
 Last updated {{ site.time | date_to_string }}.

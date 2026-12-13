@@ -7,13 +7,11 @@ use-math: true
 Here is a list of errors in my [publications](/#papers) that have been spotted
 by myself or others.
 
-_Note: This page uses MathML to render mathematical expressions._
-
 ### Koszul complexes and relative homological algebra of functors over posets
 
 [Link to paper](https://doi.org/10.1007/s10208-024-09660-z)
 
-1. Thank you to Tada Shunsuke for pointing out the following mistake.
+1. _Thank you to Tada Shunsuke for pointing out the following mistake._
 
     In &sect;4.4, we write that a functor <math><mi>F</mi><mo>:</mo><mi>J</mi><mo>&rightarrow;</mo><msub><ms>vect</ms><mi>K</mi></msub></math> is isomorphic to a subfunctor of <math><msub><mi>K</mi><mi>J</mi></msub></math> if, and only if, <math><mi>F</mi></math> is a filtration and <math><ms>dim</ms><mo>&#x2061;</mo><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">)</mo><mo>&le;</mo><mn>1</mn></math> for every <math><mi>a</mi></math> in <span style="white-space: nowrap"><math><mi>J</mi></math>.</span> This does not hold in all generality: consider the functor <math><mi>F</mi></math> defined by
     <math display="block">
