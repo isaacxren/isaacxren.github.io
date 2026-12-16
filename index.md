@@ -19,12 +19,12 @@ title: Isaac Ren
 
 <hr />
 
-| address: | {% include hidden-message.html text="I am currently here<br />But at some point I'll be<br />somewhere else" message="This is actually just an attempt at a haiku :)" %}{: style="white-space: nowrap;"}
+| address: | {% include hidden-message.html text="I am currently here<br />but at some point I'll be<br />somewhere else" message="This is actually just an attempt at a haiku :)" %}{: style="white-space: nowrap;"}
 |   email: | *f.last*@imperial.ac.uk<br />mail@*first.last*
 | twitter: | [@{{ site.twitter.username }}](https://twitter.com/{{ site.twitter.username }})
 |  github: | [@{{ site.github.username }}](https://github.com/{{ site.github.username }})
 
-<hr style="margin-top: 7px" />
+<hr class="top7" />
 </div>
 
 I am a math postdoctoral researcher at
