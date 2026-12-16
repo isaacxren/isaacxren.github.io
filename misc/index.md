@@ -11,3 +11,6 @@ Here are some random things I find worth sharing:
   playing Klondike Solitaire written entirely in `sed`. The source file is
   available at this
   [GitHub repository](https://github.com/th-rtyf-re/seditaire).
+* [mmm.isaac.ren](https://mmm.isaac.ren), an experimental **m**inimal
+  **m**onospace **m**irror of my website inspired by
+  [web design minimalism](https://dzhy.dev/posts/inspirations-for-this-blog).
