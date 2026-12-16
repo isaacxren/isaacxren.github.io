@@ -11,6 +11,9 @@
 {% unless page.hide-nav -%}
 {% include nav-card.html %}
 {%- endunless %}
+{%- if site.mono and page.use-math %}
+{%- assign content = content | replace: '<mi', '<mi mathvariant="normal"' -%}
+{% endif %}
 {% include anchor_headings.html html=content anchorAttrs='title="Click to anchor page here"' anchorClass="anchor" %}
 </main>
 {% include footer.html %}

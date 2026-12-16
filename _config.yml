@@ -20,3 +20,5 @@ exclude: ["CNAME"]
 sass:
   style: compressed
   sourcemap: never
+
+mono: false

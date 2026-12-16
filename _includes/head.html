@@ -4,6 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href=/favicon.svg rel=icon sizes=any type=image/svg+xml>
 
+{%- unless site.mono %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,100,1;1,9..144,100..900,100,1&family=Recursive:MONO@1&display=swap" rel="stylesheet">
@@ -11,14 +12,14 @@
 <link rel="stylesheet" href="https://fred-wang.github.io/MathFonts/TeXGyreSchola/mathfonts.css" />
 <!-- <link rel="stylesheet" href="https://fred-wang.github.io/MathFonts/LatinModern/mathfonts.css" /> -->
 {%- endif %}
+{%- endunless %}
 
 <link rel="stylesheet" href="/s/style.css">
 
 {% if page.title == site.title or page.title == nil -%}
 <title>{{ site.title }}</title>
-{% seo canonical=false title=false -%}
+{% seo title=false -%}
 {%- else -%}
-{% seo canonical=false -%}
+{% seo -%}
 {% endif -%}
-<link rel="canonical" href="https://isaac.ren{{ page.url }}">
 </head>

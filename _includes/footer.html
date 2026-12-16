@@ -2,11 +2,20 @@
 <div class="centered">
 <p><a href="#" title="Top of the page" class="to-top">~ ˆ ~</a></p>
 <small>
+{%- if site.mono %}
+This is the experimental <strong>m</strong>inimal <strong>m</strong>onospace <strong>m</strong>irror of my <a href="https://isaac.ren">main website</a>. Some things might be broken!
+<br />
+{%- if page.use-math %}
+This page uses MathML to render mathematical expressions, and works best in Chrome.
+<br />
+{%- endif %}
+{%- else %}
 The site’s typefaces are <a href="https://fraunces.undercase.xyz/">Fraunces</a> by Undercase Type and <a href="https://recursive.design/">Recursive Mono</a> by Arrow Type.
 <br />
 {%- if page.use-math %}
 This page uses MathML to render mathematical expressions. The mathematical typeface is <a href="https://www.gust.org.pl/projects/e-foundry/tex-gyre#Schola">TeX Gyre Schola</a> by GUST.
 <br />
+{%- endif %}
 {%- endif %}
 External links are not regularly maintained and may be broken.
 <br />
