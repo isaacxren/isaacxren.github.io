@@ -5,8 +5,12 @@ title: Isaac Ren
 ---
 
 <div class="card" markdown="1">
+{%- if site.mono %}
+{% include pixels/out.html %}
+{%- else %}
 ![A picture of me with a trombone](/s/photo.jpg "This is the current best picture of myself that I have."){:width="240px"}{:height="360"}{:fetchpriority="high"}
 <br />
+{%- endif %}
 <small>Photo credit: Flora Gaudillière, 2019</small>
 
 *Go to:*
