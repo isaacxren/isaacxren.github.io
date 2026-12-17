@@ -7,6 +7,22 @@ title: Seditaire - Klondike Solitaire in sed
 {% include seditaire/README.md %}
 {%- endcapture -%}
 {%- comment -%}
+    If monospace, replace the demo image with HTML code. We assume that there
+    is only one paragraph present in the document.
+{%- endcomment -%}
+{%- if site.mono -%}
+{%- capture seditaire-pixels -%}
+{% include seditaire-pixels.html %}
+{%- endcapture -%}
+{%- assign nodes = readme | split: "<p " -%}
+{%- assign last_nodes = nodes[1] | split: "</p>" | shift -%}
+{%- capture readme -%}
+{{ nodes[0] }}
+{% include seditaire-pixels.html %}
+{{ last_nodes[0] }}
+{%- endcapture -%}
+{%- endif -%}
+{%- comment -%}
     * We remove the first two (nonempty) lines to get a better page title
     * Temporary patch for the Rouge highlighter bug: replace `:` with `: `
 {%- endcomment -%}
