@@ -12,5 +12,5 @@ Here are some random things I find worth sharing:
   available at this
   [GitHub repository](https://github.com/th-rtyf-re/seditaire).
 * [mmm.isaac.ren](https://mmm.isaac.ren), an experimental **m**inimal
-  **m**onospace **m**irror of my website inspired by
-  [web design minimalism](https://dzhy.dev/posts/inspirations-for-this-blog).
+  **m**onospace **m**irror of my website, inspired by possibly silly ideas about
+  [web design minimalism](https://endtimes.dev/why-your-website-should-be-under-14kb-in-size/).
